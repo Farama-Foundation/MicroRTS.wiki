@@ -1,0 +1,84 @@
+# Introduction
+
+This page describes the different AIs that come built-in into microRTS. All of these AIs (except for RandomAI and RandomBiasedAI) asume fully-observable settings. microRTS does not come yet with any AI that can handle partial observability.
+
+Many techniques come in two flavors: standard, and "Continuing". For example, there are two version of the the MonteCarlo search AI, one called "MonteCarlo" and the other "ContinuingMC". The first is a simple implementation of a MonteCarlo search technique. It just takes as an input the current state of the game, and how many MonteCarlo simulations can it perform. The "ContinuingMC" version receives as input the amount of time it can use per game frame, and makes sure not to use more than that per frame. Also, since the game is deterministic, this can be exploited to split the computation between more than one game frame.
+
+Most AI techniques implemented in microRTS come in these two flavors. The standard versions are provided just for debugging purposes, and the "Continuing" versions are the ones that should be used if we want the AI to respect the time limit imposed by the game to decide the next move.
+
+microRTS comes built-in with several families of AI strategies: hard-coded strategies, minimax alpha-beta search strategies, Monte Carlo search strategies, and Monte Carlo Tree Search strategies. Also, an additional "AI" (that gui/MouseController.java) is provided that basically lets a human play that game.
+
+
+Let us describe each one of them in detail.
+
+# Hard-Coded Strategies
+
+ * *RandomAI*: executes moves at random.
+
+ * *RandomBiasedAI*: executes moves at random, but with a strong bias towards attacking, harvesting, and returning (5 times more probability).
+
+ * *WorkerRush*: The *WorkerRush* AI uses the abstraction layer implemented in the package "ai.abstraction" to implement a very simple rush strategy that consists of: training workers continuously, make one of them gather resources, and send all the other ones to attack immediately to the closest enemy unit.
+
+ * *LightRush*: The *LightRush* AI also uses the abstraction layer implemented in the package "ai.abstraction", and implements a rush strategy that consists of: training one worker and make it gather resources. Once there are enough resources for building barracks, build a barracks. From that point on, train Light units constantly, and sent them to attack immediately to the nearest enemy unit.
+
+ * *HeavyRush*: The *HeavyRush* AI also uses the abstraction layer implemented in the package "ai.abstraction", and implements a rush strategy that consists of: training one worker and make it gather resources. Once there are enough resources for building barracks, build a barracks. From that point on, train Heavy units constantly, and sent them to attack immediately to the nearest enemy unit.
+
+ * *RangedRush*: The *RangedRush* AI also uses the abstraction layer implemented in the package "ai.abstraction", and implements a rush strategy that consists of: training one worker and make it gather resources. Once there are enough resources for building barracks, build a barracks. From that point on, train Ranged units constantly, and sent them to attack immediately to the nearest enemy unit.
+
+ * *PortfolioAI*: This AI receives as input parameters a set of hoard-coded strategies. At run time, it tries them all, and determines which is the best one to use. This is basically Churchill and Buro's idea of portfoiio search (see this [http://ieeexplore.ieee.org/xpl/login.jsp?tp=&arnumber=6633643&url=http%3A%2F%2Fieeexplore.ieee.org%2Fxpls%2Fabs_all.jsp%3Farnumber%3D6633643 paper]). 
+
+
+# Minimax Alpha-Beta Search Strategies
+
+This package implements the strategies reported in this paper ( http://arxiv.org/abs/1208.1940 ), and some additional ones. Most are variants of the RTMM (Real-Time Minimax) algorithm. The RTMM algorithm is designed to deal with durative actions in real-time games. Although it can handle simultaneous action games, it does not have any particular strategy to assess the proper minimax value of a situation where two players can execute a move simultaneously, and thus, it will over or underestimate the value of some of those situations. 
+
+ * *RTMinimax* is the basic algorithm, which will simply open a tree up to the desired depth. Depth of the tree in RTMM is defined by time, not by number of moves, as in the standard minimax algorithm for turn-based games.
+
+ * *IDRTMinimax* is an iterative-deepening wrapper over *RTMinimax* that exploits the available time (specified in the constructor) to search in a tree as deep as possible.
+
+ * *IDContinuingRTMinimax* is a modification of *IDRTMinimax* that exploits the fact that microRTS is deterministic in order to better use the available time. For example, if in a particular game cycle no move can be executed, the game is forwarded to the next decision cycle (since it is deterministic, this can be done, as long as we are the player that will move next), and then a search process can start already (more details in http://arxiv.org/abs/1208.1940 ).
+
+ * *IDContinuingRTMinimaxRandomized* is a small modification over *IDContinuingRTMinimax* implementing the idea of randomized alpha-beta (see "Heuristic search applied to abstract combat games" by Kovarsky and Buro, 2005) in order to better assess the value of situations where both players can execute moves simultaneously.
+
+ * *ABCD* the ABCD algorithm presented by Churchill and Buro at AIIDE 2012. It is very similar to RTMM, but uses tree alteration to minimize the over or underestimation that results from simultaneous action games, and also uses a play-out policy in the leaves of the tree to have a better look ahead. Two versions are available, one that exhaustively explores each branch in each node of the tree, and one that only explores a specified percentage (DownsamplingABCD).
+
+# Monte Carlo Search Strategies
+
+This package contains a collection of strategies that are based on the basic Monte Carlo search principle. For each possible move that can be executed, these strategies play a number of random games, and with those, they estimate the expected reward of each move. The main difference between these basic Monte Carlo strategies and the strategies in the following packages, is that the later create a tree, whereas the basic Monte Carlo search strategies do not.
+
+There are 3 basic strategies:
+
+ * *MonteCarlo*: this strategy simply considers every possible move, runs random game simulations from each of them uniformly. Each random game is player up to a certain time-limit. At the end of each of the random games, a heuristic function is used to estimate the value of the resulting game position. The main issue of this strategy is that the number of available moves in an RTS game is exponential in the number of units in the board, and thus, unless the game board is very simple, it is not possible to run even one random game per each of the available moves.
+
+ * *DownsamplingMonteCarlo*: this strategy addresses the weakness of *MonteCarlo* by not considering all the possible moves that are available. It generates a constant size (maxactions), random sample of moves, and it only considers those. This strategy has the shortcoming of not considering all the available moves, but it has the strength of at least sampling each of the ones that it considers a significant number of times.
+
+ * *NaiveMonteCarlo*: this strategy is another approach to address the problem of the *MonteCarlo* strategy. It considers the moves of each of the units in the board separately in order to smartly decide which moves to consider. See this [http://www.aaai.org/ocs/index.php/AIIDE/AIIDE13/paper/download/7377/7589 paper] for a description of the AI.
+
+  * *LSI*: this is a Monte Carlo search with Linear Side Information, contributed by Alexander Shleyfman, Antonin Komenda and Carmel Domshlak. The theory behind this AI can be found on this [http://iew3.technion.ac.il/~dcarmel/Papers/Sources/ecai14c.pdf paper]
+Also, "Continuing" versions of all some of the above strategies are available.
+
+
+=UCT-based Strategies=
+
+Once one has a real-time variant of Minimax, implementing a real-time variant of UCT is fairly simple. This package contains three versions of real-time UCT (with their respective "Continuing" versions).
+
+ * *UCT*: a standard real-time version of UCT based on the ideas of RTMM. This algorithms has 2 main problems: 1) the exponential number of moves in RTS games (same as for *MonteCarlo*), and 2) it overestimates the value of positions where both players can execute moves simultaneously (same as for *RTMinimax*).
+
+ * *DownsamplingUCT*: same idea as *DownsamplingMC*, but applied to UCT. In other words, only a predefined number of actions are considered at each node in the search tree, this prevents the exponential growth of the tree.
+
+ * *UCTUnitActions*: this version opens a search tree that is based on unit-actions rather than on player-actions. This avoids the exponential number of actions to some extent, although not completely. I am still working on an in-depth description of this strategy, that will be posted here soon.
+
+
+# Monte Carlo Tree Search Strategies (Other than UCT)
+
+Finally, we also provide a MCTS algorithm that combines the naive-sampling idea of *NaiveMonteCarlo* with MCTS, resulting on a new Monte-Carlo Tree Search algorithm that I call "NaiveMCTS". I am still working on an in-depth description of this strategy, that will be posted here soon.
+
+=Empirical Comparison=
+
+In order to compare how do they perform against each other, I ran some evaluations pitting each AI against each other in some maps. Here are the results in the "basesWorkers8x8.xml" map. I ran 20 games for each pair of strategies (where in half of them one strategy controlled player1, and in the other half it controlled player2). Since there are lots of AIs, and games have to run at regular speed (they cannot be accelerated), these experiments took several weeks of CPU time to complete. I am still waiting to have more cycles available to run more games and get more statistically significant results. If you have implemented an AI for microRTS and want it to appear here, just let me know.
+
+You can see the current results in this [http://www.aaai.org/ocs/index.php/AIIDE/AIIDE13/paper/download/7377/7589 paper].
+
+The results are inconclusive since 20 games is not enough for being very statistically significant, but I'll be running more experiments. However, it is clear that Monte Carlo techniques work better than scripted or than standard alphabeta, and that standard UCT doesn't work. However, UCT with some improvements, like downsampling of actions, performs better. The AIs that performed better are NaiveMCTS and DownsamplingUCT. 
+
+(more experiments to follow)

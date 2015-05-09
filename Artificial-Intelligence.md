@@ -29,13 +29,11 @@ Let us describe each one of them in detail.
 
 This package implements the strategies reported in this paper ( http://arxiv.org/abs/1208.1940 ), and some additional ones. Most are variants of the RTMM (Real-Time Minimax) algorithm. The RTMM algorithm is designed to deal with durative actions in real-time games. Although it can handle simultaneous action games, it does not have any particular strategy to assess the proper minimax value of a situation where two players can execute a move simultaneously, and thus, it will over or underestimate the value of some of those situations. 
 
- * *RTMinimax* is the basic algorithm, which will simply open a tree up to the desired depth. Depth of the tree in RTMM is defined by time, not by number of moves, as in the standard minimax algorithm for turn-based games.
+ * *RTMinimax* is the basic algorithm, which will simply open a tree up to the desired depth. Depth of the tree in RTMM is defined by time, not by number of moves as in the standard minimax algorithm for turn-based games (more details in http://arxiv.org/abs/1208.1940 ).
 
- * *IDRTMinimax* is an iterative-deepening wrapper over *RTMinimax* that exploits the available time (specified in the constructor) to search in a tree as deep as possible.
+ * *IDRTMinimax* is an iterative-deepening version of *RTMinimax* that exploits the available time (specified in the constructor) to search in a tree as deep as possible.
 
- * *IDContinuingRTMinimax* is a modification of *IDRTMinimax* that exploits the fact that microRTS is deterministic in order to better use the available time. For example, if in a particular game cycle no move can be executed, the game is forwarded to the next decision cycle (since it is deterministic, this can be done, as long as we are the player that will move next), and then a search process can start already (more details in http://arxiv.org/abs/1208.1940 ).
-
- * *IDContinuingRTMinimaxRandomized* is a small modification over *IDContinuingRTMinimax* implementing the idea of randomized alpha-beta (see "Heuristic search applied to abstract combat games" by Kovarsky and Buro, 2005) in order to better assess the value of situations where both players can execute moves simultaneously.
+ * *IDRTMinimaxRandomized* is a small modification over *IDContinuingRTMinimax* implementing the idea of randomized alpha-beta (see "Heuristic search applied to abstract combat games" by Kovarsky and Buro, 2005) in order to better assess the value of situations where both players can execute moves simultaneously.
 
  * *ABCD* the ABCD algorithm presented by Churchill and Buro at AIIDE 2012. It is very similar to RTMM, but uses tree alteration to minimize the over or underestimation that results from simultaneous action games, and also uses a play-out policy in the leaves of the tree to have a better look ahead. Two versions are available, one that exhaustively explores each branch in each node of the tree, and one that only explores a specified percentage (DownsamplingABCD).
 

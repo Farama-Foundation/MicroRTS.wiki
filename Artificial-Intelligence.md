@@ -35,7 +35,7 @@ This package implements the strategies reported in this paper ( http://arxiv.org
 
  * *IDRTMinimaxRandomized* is a small modification over *IDContinuingRTMinimax* implementing the idea of randomized alpha-beta (see "Heuristic search applied to abstract combat games" by Kovarsky and Buro, 2005) in order to better assess the value of situations where both players can execute moves simultaneously.
 
- * *ABCD* the ABCD algorithm presented by Churchill and Buro at AIIDE 2012. It is very similar to RTMM, but uses tree alteration to minimize the over or underestimation that results from simultaneous action games, and also uses a play-out policy in the leaves of the tree to have a better look ahead. Two versions are available, one that exhaustively explores each branch in each node of the tree, and one that only explores a specified percentage (DownsamplingABCD).
+ * *ABCD*/*IDABCD* the ABCD algorithm presented by Churchill and Buro at AIIDE 2012. It is very similar to RTMM, but uses tree alteration to minimize the over or underestimation that results from simultaneous action games, and also uses a play-out policy in the leaves of the tree to have a better look ahead. .
 
 # Monte Carlo Search Strategies
 

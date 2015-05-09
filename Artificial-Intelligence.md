@@ -37,7 +37,7 @@ This package implements the strategies reported in this paper ( http://arxiv.org
 
  * *IDRTMinimaxRandomized* is a small modification over *IDContinuingRTMinimax* implementing the idea of randomized alpha-beta (see "Heuristic search applied to abstract combat games" by Kovarsky and Buro, 2005) in order to better assess the value of situations where both players can execute moves simultaneously.
 
- * *ABCD*/*IDABCD* the ABCD algorithm presented by Churchill and Buro at AIIDE 2012. It is very similar to RTMM, but uses tree alteration to minimize the over or underestimation that results from simultaneous action games, and also uses a play-out policy in the leaves of the tree to have a better look ahead. .
+ * *ABCD*/*IDABCD* the ABCD algorithm presented in "Fast Heuristic Search for RTS Game Combat Scenarios", Churchill and Buro ([paper](http://musicweb.ucsd.edu/~sdubnov/Mu270d/AIIDE12/01/AIIDE12-027.pdf)). It is very similar to RTMM, but uses tree alteration to minimize the over or underestimation that results from simultaneous action games, and also uses a play-out policy in the leaves of the tree to have a better look ahead. .
 
 ### Monte Carlo Search Strategies
 
@@ -47,9 +47,10 @@ There are 3 basic strategies:
 
  * *MonteCarlo*: this strategy simply considers every possible move, runs random game simulations from each of them uniformly. Each random game is player up to a certain time-limit. At the end of each of the random games, a heuristic function is used to estimate the value of the resulting game position. The main issue of this strategy is that the number of available moves in an RTS game is exponential in the number of units in the board, and thus, unless the game board is very simple, it is not possible to run even one random game per each of the available moves. Additionally, an optional parameter "MAX_ACTIONS" can be provided. This addresses a weakness of Monte Carlo search in domains with a combinatorial number of actions. It only considers a subset of all the possible actions that can be executed in a given game state (of size MAX_ACTIONS). This strategy has the shortcoming of not considering all the available moves, but it has the strength of at least sampling each of the ones that it considers a significant number of times.
 
- * *NaiveMonteCarlo*: this strategy is another approach to address the problem of the *MonteCarlo* strategy. It considers the moves of each of the units in the board separately in order to smartly decide which moves to consider. See this [http://www.aaai.org/ocs/index.php/AIIDE/AIIDE13/paper/download/7377/7589 paper] for a description of the AI.
+ * *NaiveMonteCarlo*: this strategy is another approach to address the problem of the *MonteCarlo* strategy. It considers the moves of each of the units in the board separately in order to smartly decide which moves to consider. See "The Combinatorial Multi-Armed Bandit Problem and Its Application to Real-Time Strategy Games", Ontanon [paper](http://www.aaai.org/ocs/index.php/AIIDE/AIIDE13/paper/download/7377/7589) for a description of the AI.
 
- * *LSI*: this is a Monte Carlo search with Linear Side Information, contributed by Alexander Shleyfman, Antonin Komenda and Carmel Domshlak. The theory behind this AI can be found on this [http://iew3.technion.ac.il/~dcarmel/Papers/Sources/ecai14c.pdf paper]
+ * *LSI*: this is a Monte Carlo search with Linear Side Information, contributed by Alexander Shleyfman, Antonin Komenda and Carmel Domshlak. The theory behind this AI can be found in "On Combinatorial Actions
+and CMABs with Linear Side Information", Shleyfman and Komenda and Domshlak [paper](http://iew3.technion.ac.il/~dcarmel/Papers/Sources/ecai14c.pdf)
 
 
 ### UCT-based Strategies
@@ -66,7 +67,7 @@ Once one has a real-time variant of Minimax, implementing a real-time variant of
 
 A collection of MCTS AIs that use different bandit strategies are provided:
 
- * *MLPSMCTS*: This is a MCTS implementation using a version of the MLPS (Match Learning with Polynomial Storage) sampling strategy (see "Learning Multiuser Channel Allocations in Cognitive Radio Networks: A Combinatorial Multi-Armed Bandit Formulation", Gai, Krishnamachari and Jain [http://www-scf.usc.edu/~ygai/papers/DySPAN2010.pdf paper]).
+ * *MLPSMCTS*: This is a MCTS implementation using a version of the MLPS (Match Learning with Polynomial Storage) sampling strategy (see "Learning Multiuser Channel Allocations in Cognitive Radio Networks: A Combinatorial Multi-Armed Bandit Formulation", Gai, Krishnamachari and Jain [paper](http://www-scf.usc.edu/~ygai/papers/DySPAN2010.pdf)).
 
 Finally, we also provide a MCTS algorithm that combines the naive-sampling idea of *NaiveMonteCarlo* with MCTS, resulting on a new Monte-Carlo Tree Search algorithm that I call "NaiveMCTS". I am still working on an in-depth description of this strategy, that will be posted here soon.
 
@@ -76,7 +77,7 @@ In order to compare how do they perform against each other, I ran some evaluatio
 
 *Comparisons*: although a comprehensive comparison of all the different AIs with various configuration parameters would take an unreasonable amount of CPU time, but some comparisons have been published. For example:
 
-* Introduction of NaiveMonteCarlo and NaiveMCTS search [http://www.aaai.org/ocs/index.php/AIIDE/AIIDE13/paper/download/7377/7589 paper]. It is clear from those results that Monte Carlo techniques work better than scripted or than standard alphabeta, and that standard UCT doesn't work. However, UCT with some improvements, like downsampling of actions, performs better. The AIs that performed better are NaiveMCTS and DownsamplingUCT. 
+* Introduction of NaiveMonteCarlo and NaiveMCTS search ("The Combinatorial Multi-Armed Bandit Problem and Its Application to Real-Time Strategy Games", Ontanon [paper](http://www.aaai.org/ocs/index.php/AIIDE/AIIDE13/paper/download/7377/7589)). It is clear from those results that Monte Carlo techniques work better than scripted or than standard alphabeta, and that standard UCT doesn't work. However, UCT with some improvements, like downsampling of actions, performs better. The AIs that performed better are NaiveMCTS and DownsamplingUCT. 
 
 
 ### Continuing/PseudoContinuing AIs

@@ -56,10 +56,9 @@ Once one has a real-time variant of Minimax, implementing a real-time variant of
 
  * *UCT*: a standard real-time version of UCT based on the ideas of RTMM. This algorithms has 2 main problems: 1) the exponential number of moves in RTS games (same as for *MonteCarlo*), and 2) it overestimates the value of positions where both players can execute moves simultaneously (same as for *RTMinimax*).
 
- * *DownsamplingUCT*: same idea as *DownsamplingMC*, but applied to UCT. In other words, only a predefined number of actions are considered at each node in the search tree, this prevents the exponential growth of the tree.
+ * *DownsamplingUCT*: only a predefined number of actions are considered at each node in the search tree (selected at random from the set of all possible actions).
 
- * *UCTUnitActions*: this version opens a search tree that is based on unit-actions rather than on player-actions. This avoids the exponential number of actions to some extent, although not completely. I am still working on an in-depth description of this strategy, that will be posted here soon.
-
+ * *UCTUnitActions*: this version opens a search tree that is based on unit-actions rather than on player-actions. This avoids the exponential number of actions to some extent, although not completely. 
 
 # Monte Carlo Tree Search Strategies (Other than UCT)
 

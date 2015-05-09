@@ -7,7 +7,7 @@ microRTS comes built-in with several families of AI strategies: hard-coded strat
 
 Let us describe each one of them in detail.
 
-# Hard-Coded Strategies
+### Hard-Coded Strategies
 
  * *RandomAI*: executes moves at random.
 
@@ -25,7 +25,7 @@ Let us describe each one of them in detail.
 
 * *PGSAI* (Portfolio Greedy Search): This AI receives as input parameters a set of Scripts that can be used to control single units in the game. It performs greedy search to determine which is the script that each of the units should be using. (This is an extended version of Churchill and Buro's algorithm [https://www.skatgame.net/mburo/ps/combat13.pdf]; the extension is because their algorithm was only for combat scenarios where no new units can be created; the version in microRTS considers this later case, and can be applied to the full game).
 
-# Minimax Alpha-Beta Search Strategies
+### Minimax Alpha-Beta Search Strategies
 
 This package implements the strategies reported in this paper ( http://arxiv.org/abs/1208.1940 ), and some additional ones. Most are variants of the RTMM (Real-Time Minimax) algorithm. The RTMM algorithm is designed to deal with durative actions in real-time games. Although it can handle simultaneous action games, it does not have any particular strategy to assess the proper minimax value of a situation where two players can execute a move simultaneously, and thus, it will over or underestimate the value of some of those situations. 
 
@@ -37,7 +37,7 @@ This package implements the strategies reported in this paper ( http://arxiv.org
 
  * *ABCD*/*IDABCD* the ABCD algorithm presented by Churchill and Buro at AIIDE 2012. It is very similar to RTMM, but uses tree alteration to minimize the over or underestimation that results from simultaneous action games, and also uses a play-out policy in the leaves of the tree to have a better look ahead. .
 
-# Monte Carlo Search Strategies
+### Monte Carlo Search Strategies
 
 This package contains a collection of strategies that are based on the basic Monte Carlo search principle. For each possible move that can be executed, these strategies play a number of random games, and with those, they estimate the expected reward of each move. The main difference between these basic Monte Carlo strategies and the strategies in the following packages, is that the later create a tree, whereas the basic Monte Carlo search strategies do not.
 
@@ -50,7 +50,7 @@ There are 3 basic strategies:
  * *LSI*: this is a Monte Carlo search with Linear Side Information, contributed by Alexander Shleyfman, Antonin Komenda and Carmel Domshlak. The theory behind this AI can be found on this [http://iew3.technion.ac.il/~dcarmel/Papers/Sources/ecai14c.pdf paper]
 
 
-=UCT-based Strategies=
+### UCT-based Strategies
 
 Once one has a real-time variant of Minimax, implementing a real-time variant of UCT is fairly simple. This package contains three versions of real-time UCT (with their respective "Continuing" versions).
 
@@ -60,11 +60,11 @@ Once one has a real-time variant of Minimax, implementing a real-time variant of
 
  * *UCTUnitActions*: this version opens a search tree that is based on unit-actions rather than on player-actions. This avoids the exponential number of actions to some extent, although not completely. 
 
-# Monte Carlo Tree Search Strategies (Other than UCT)
+### Monte Carlo Tree Search Strategies (Other than UCT)
 
 Finally, we also provide a MCTS algorithm that combines the naive-sampling idea of *NaiveMonteCarlo* with MCTS, resulting on a new Monte-Carlo Tree Search algorithm that I call "NaiveMCTS". I am still working on an in-depth description of this strategy, that will be posted here soon.
 
-=Empirical Comparison=
+### Empirical Comparison
 
 In order to compare how do they perform against each other, I ran some evaluations pitting each AI against each other in some maps. Here are the results in the "basesWorkers8x8.xml" map. I ran 20 games for each pair of strategies (where in half of them one strategy controlled player1, and in the other half it controlled player2). Since there are lots of AIs, and games have to run at regular speed (they cannot be accelerated), these experiments took several weeks of CPU time to complete. I am still waiting to have more cycles available to run more games and get more statistically significant results. If you have implemented an AI for microRTS and want it to appear here, just let me know.
 
@@ -73,4 +73,6 @@ In order to compare how do they perform against each other, I ran some evaluatio
 * Introduction of NaiveMonteCarlo and NaiveMCTS search [http://www.aaai.org/ocs/index.php/AIIDE/AIIDE13/paper/download/7377/7589 paper]. It is clear from those results that Monte Carlo techniques work better than scripted or than standard alphabeta, and that standard UCT doesn't work. However, UCT with some improvements, like downsampling of actions, performs better. The AIs that performed better are NaiveMCTS and DownsamplingUCT. 
 
 
-*Continuing/PseudoContinuing AIs*: by default, all the AIs in microRTS (Except those starting with the keyword "Continuing") only do any computation in those game frames where they have any idle unit to which to assign an action to. However, since microRTS is deterministic, it might be the case that at a given game frame, we know that one of our units will become idle in N frames, and that during those N frames, no unit of the opponent will become idle. If that is the case, then we should start using all of those N frames to decide which is the next best move, instead of just waiting until it is time to move. Some of the AIs built into microRTS can do that. In particular, all the AIs that extend the "InterruptibleAIWithComputationBudget" class can spread their computation across multiple game frames. If you create an "ContinuingAI" and pass, as a parameter any AI that extends InterruptibleAIWithComputationBudget, then the AI will exploit this fact, to maximize the amount of computation time available. 
+### Continuing/PseudoContinuing AIs
+ 
+By default, all the AIs in microRTS (Except those starting with the keyword "Continuing") only do any computation in those game frames where they have any idle unit to which to assign an action to. However, since microRTS is deterministic, it might be the case that at a given game frame, we know that one of our units will become idle in N frames, and that during those N frames, no unit of the opponent will become idle. If that is the case, then we should start using all of those N frames to decide which is the next best move, instead of just waiting until it is time to move. Some of the AIs built into microRTS can do that. In particular, all the AIs that extend the "InterruptibleAIWithComputationBudget" class can spread their computation across multiple game frames. If you create an "ContinuingAI" and pass, as a parameter any AI that extends InterruptibleAIWithComputationBudget, then the AI will exploit this fact, to maximize the amount of computation time available. 

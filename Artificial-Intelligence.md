@@ -21,11 +21,11 @@ Let us describe each one of them in detail.
 
  * *RangedRush*: The *RangedRush* AI also uses the abstraction layer implemented in the package "ai.abstraction", and implements a rush strategy that consists of: training one worker and make it gather resources. Once there are enough resources for building barracks, build a barracks. From that point on, train Ranged units constantly, and sent them to attack immediately to the nearest enemy unit.
 
- * *PortfolioAI*: This AI receives as input parameters a set of hoard-coded strategies. At run time, it tries them all, and determines which is the best one to use. This is basically Churchill and Buro's idea of portfoiio search (see "
-Portfolio greedy search and simulation for large-scale combat in starcraft" Churchill and Buro [paper](http://ieeexplore.ieee.org/xpl/login.jsp?tp=&arnumber=6633643&url=http%3A%2F%2Fieeexplore.ieee.org%2Fxpls%2Fabs_all.jsp%3Farnumber%3D6633643))).
+ * *PortfolioAI*: This AI receives as input parameters a set of hoard-coded strategies. At run time, it tries them all, and determines which is the best one to use.
 
 
-* *PGSAI* (Portfolio Greedy Search): This AI receives as input parameters a set of Scripts that can be used to control single units in the game. It performs greedy search to determine which is the script that each of the units should be using. (This is an extended version of Churchill and Buro's algorithm [https://www.skatgame.net/mburo/ps/combat13.pdf]; the extension is because their algorithm was only for combat scenarios where no new units can be created; the version in microRTS considers this later case, and can be applied to the full game).
+* *PGSAI* (Portfolio Greedy Search): This AI receives as input parameters a set of Scripts that can be used to control single units in the game. It performs greedy search to determine which is the script that each of the units should be using. This is an extended version of Churchill and Buro's algorithm (see "
+Portfolio greedy search and simulation for large-scale combat in starcraft" Churchill and Buro [paper](http://ieeexplore.ieee.org/xpl/login.jsp?tp=&arnumber=6633643&url=http%3A%2F%2Fieeexplore.ieee.org%2Fxpls%2Fabs_all.jsp%3Farnumber%3D6633643))); the extension is because their algorithm was only for combat scenarios where no new units can be created; the version in microRTS considers this later case, and can be applied to the full game.
 
 ### Minimax Alpha-Beta Search Strategies
 

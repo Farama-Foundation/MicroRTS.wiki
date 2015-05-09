@@ -62,6 +62,10 @@ Once one has a real-time variant of Minimax, implementing a real-time variant of
 
 ### Monte Carlo Tree Search Strategies (Other than UCT)
 
+A collection of MCTS AIs that use different bandit strategies are provided:
+
+ * *MLPSMCTS*: This is a MCTS implementation using a version of the MLPS (Match Learning with Polynomial Storage) sampling strategy (see "Learning Multiuser Channel Allocations in Cognitive Radio Networks: A Combinatorial Multi-Armed Bandit Formulation", Gai, Krishnamachari and Jain [http://www-scf.usc.edu/~ygai/papers/DySPAN2010.pdf paper]).
+
 Finally, we also provide a MCTS algorithm that combines the naive-sampling idea of *NaiveMonteCarlo* with MCTS, resulting on a new Monte-Carlo Tree Search algorithm that I call "NaiveMCTS". I am still working on an in-depth description of this strategy, that will be posted here soon.
 
 ### Empirical Comparison

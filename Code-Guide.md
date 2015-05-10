@@ -14,7 +14,7 @@ The source code is organized in 5 packages:
 
 If you are new to microRTS and want to use it for your research, I recommend checking the tests/GameVisualSimulationTest.java, that loads a map, creates two AIs, and runs a complete game simulation with them. So, it illustrates the whole process of how to run a game, how to control the game speed, etc.
 
-Also, if you want to try to play the game yourself, you can run the tests/PlayGameWithMouseTest.java, that loads a map, and runs a game where a human (controlling the game with mouse) plays player 0, and a random AI plays player 1. See instructions in the "gui/MouseController.java" class for how to play the game with mouse.
+Also, if you want to try to play the game yourself, you can run the tests/PlayGameWithMouseTest.java, that loads a map, and runs a game where a human (controlling the game with mouse) plays player 0, and a random AI plays player 1. See instructions in the "gui/MouseController.java" class for how to play the game with mouse. See this YouTube [video](https://www.youtube.com/watch?v=ZsKKAoiD7B0). Also, you can run a GUI that will let you load maps, and test different AIs in these maps (gui/frontend/FrontEnd.java).
 
 
 # Game State

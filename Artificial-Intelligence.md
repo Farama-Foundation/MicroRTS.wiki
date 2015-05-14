@@ -43,15 +43,14 @@ This package implements the strategies reported in this paper ( http://arxiv.org
 
 This package contains a collection of strategies that are based on the basic Monte Carlo search principle. For each possible move that can be executed, these strategies play a number of random games, and with those, they estimate the expected reward of each move. The main difference between these basic Monte Carlo strategies and the strategies in the following packages, is that the later create a tree, whereas the basic Monte Carlo search strategies do not.
 
-There are 3 basic strategies:
+There are 2 basic strategies:
 
  * *MonteCarlo*: this strategy simply considers every possible move, runs random game simulations from each of them uniformly. Each random game is player up to a certain time-limit. At the end of each of the random games, a heuristic function is used to estimate the value of the resulting game position. The main issue of this strategy is that the number of available moves in an RTS game is exponential in the number of units in the board, and thus, unless the game board is very simple, it is not possible to run even one random game per each of the available moves. Additionally, an optional parameter "MAX_ACTIONS" can be provided. This addresses a weakness of Monte Carlo search in domains with a combinatorial number of actions. It only considers a subset of all the possible actions that can be executed in a given game state (of size MAX_ACTIONS). This strategy has the shortcoming of not considering all the available moves, but it has the strength of at least sampling each of the ones that it considers a significant number of times.
-
- * *NaiveMonteCarlo*: this strategy is another approach to address the problem of the *MonteCarlo* strategy. It considers the moves of each of the units in the board separately in order to smartly decide which moves to consider. See "The Combinatorial Multi-Armed Bandit Problem and Its Application to Real-Time Strategy Games", Ontanon [paper](http://www.aaai.org/ocs/index.php/AIIDE/AIIDE13/paper/download/7377/7589) for a description of the AI.
 
  * *LSI*: this is a Monte Carlo search with Linear Side Information, contributed by Alexander Shleyfman, Antonin Komenda and Carmel Domshlak. The theory behind this AI can be found in "On Combinatorial Actions
 and CMABs with Linear Side Information", Shleyfman and Komenda and Domshlak [paper](http://iew3.technion.ac.il/~dcarmel/Papers/Sources/ecai14c.pdf)
 
+Moreover, notice that all the MCTS strategies described below (including UCT) can be turned into plain Monte Carlo strategies by just setting the MAX_DEPTH of their trees to 1.
 
 ### UCT-based Strategies
 

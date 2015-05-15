@@ -74,7 +74,7 @@ Finally, we also provide a MCTS algorithm that combines the naive-sampling idea 
 
 microRTS also includes a version of the AHTN (Adversarial HTN) planning algorithm, together with 5 different HTN domain definitions (in the "ahtn" folder):
 
-* *AHTN*: an implementation of the AHTN algorithm that integrates minimax alpha-beta search with HTN planning. For a description of the algorithm, see: "Adversarial Hierarchical-Task Network Planning for Complex Real-Time Games", Ontanon and Buro *to appear in IJCAI 2015*.
+* *AHTN*: an implementation of the AHTN algorithm that integrates minimax alpha-beta search with HTN planning. For a description of the algorithm, see: "Adversarial Hierarchical-Task Network Planning for Complex Real-Time Games", Ontanon and Buro (*to appear in IJCAI 2015*).
 
 The current implementation of AHTN is a bit inefficient, since it constantly clones large parts of the HTN plan structure. This will be fixed in the near future.
 

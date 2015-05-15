@@ -70,6 +70,14 @@ A collection of MCTS AIs that use different bandit strategies are provided:
 
 Finally, we also provide a MCTS algorithm that combines the naive-sampling idea of *NaiveMonteCarlo* with MCTS, resulting on a new Monte-Carlo Tree Search algorithm that I call "NaiveMCTS". I am still working on an in-depth description of this strategy, that will be posted here soon.
 
+### Hierarchical Task-Network Planning
+
+microRTS also includes a version of the AHTN (Adversarial HTN) planning algorithm, together with 5 different HTN domain definitions (in the "ahtn" folder):
+
+* *AHTN*: an implementation of the AHTN algorithm that integrates minimax alpha-beta search with HTN planning. For a description of the algorithm, see: "Adversarial Hierarchical-Task Network Planning for Complex Real-Time Games", Ontanon and Buro *to appear in IJCAI 2015*.
+
+The current implementation of AHTN is a bit inefficient, since it constantly clones large parts of the HTN plan structure. This will be fixed in the near future.
+
 ### Empirical Comparison
 
 In order to compare how do they perform against each other, I ran some evaluations pitting each AI against each other in some maps. Here are the results in the "basesWorkers8x8.xml" map. I ran 20 games for each pair of strategies (where in half of them one strategy controlled player1, and in the other half it controlled player2). Since there are lots of AIs, and games have to run at regular speed (they cannot be accelerated), these experiments took several weeks of CPU time to complete. I am still waiting to have more cycles available to run more games and get more statistically significant results. If you have implemented an AI for microRTS and want it to appear here, just let me know.

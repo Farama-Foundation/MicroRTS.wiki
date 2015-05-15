@@ -78,14 +78,6 @@ microRTS also includes a version of the AHTN (Adversarial HTN) planning algorith
 
 The current implementation of AHTN is a bit inefficient, since it constantly clones large parts of the HTN plan structure. This will be fixed in the near future.
 
-### Empirical Comparison
-
-In order to compare how do they perform against each other, I ran some evaluations pitting each AI against each other in some maps. Here are the results in the "basesWorkers8x8.xml" map. I ran 20 games for each pair of strategies (where in half of them one strategy controlled player1, and in the other half it controlled player2). Since there are lots of AIs, and games have to run at regular speed (they cannot be accelerated), these experiments took several weeks of CPU time to complete. I am still waiting to have more cycles available to run more games and get more statistically significant results. If you have implemented an AI for microRTS and want it to appear here, just let me know.
-
-*Comparisons*: although a comprehensive comparison of all the different AIs with various configuration parameters would take an unreasonable amount of CPU time, but some comparisons have been published. For example:
-
-* Introduction of NaiveMonteCarlo and NaiveMCTS search ("The Combinatorial Multi-Armed Bandit Problem and Its Application to Real-Time Strategy Games", Ontanon [paper](http://www.aaai.org/ocs/index.php/AIIDE/AIIDE13/paper/download/7377/7589)). It is clear from those results that Monte Carlo techniques work better than scripted or than standard alphabeta, and that standard UCT doesn't work. However, UCT with some improvements, like downsampling of actions, performs better. The AIs that performed better are NaiveMCTS and DownsamplingUCT. 
-
 
 ### Continuing/PseudoContinuing AIs
  

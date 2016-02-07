@@ -47,7 +47,7 @@ A class called BranchingFactorCalculator in the ai package can be used to calcul
 
 # Unit Types
 
-Unit types can be defined through the *UnitType* class. However, we recommend using the predefined set of units (defined in the *UnitTypeTable* class), which are:
+Unit types can be defined through the *UnitType* class. However, I recommend using the predefined set of units (defined in the *UnitTypeTable* class as the VERSION_ORIGINAL version), since this allows for easy comparison of results among different publications. The default units are:
 
  * *Resource*: the source of resources, doesn't belong to any player, and cannot execute any actions. It only has one parameter: resources left. When the number of resources left reaches 0, the unit disappears.
  * *Base*: have 10 hit points, cost 10 resources to build, and take 250 time units to be built. They can only execute one action, produce. And they can only produce Workers. 

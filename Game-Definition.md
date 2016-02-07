@@ -35,7 +35,12 @@ Each different unit type can execute only a subset of these actions.
 
 Each unit can only execute one action at a time. When an action is issued to a unit, the action is carried out until the end, and cannot be canceled. All units *need* to be executing an action at all times. When an action finishes, the AI is responsible for issuing another action, otherwise a game cycle cannot be simulated. If the AI doesn't want a unit to execute an action in a particular game cycle, then it has to issue the special *none* action. The *none* action takes exactly as long as the *move* action.
 
-The attack action damages the target unit in the very last cycle of the attack. So, if a unit starts attacking, and the target unit moves away before the attack is over, there will be no damage (since the target unit is not there any more). If two units try to move into the same cell, at the same time (moves are effective in the very last time step of the move action), both actions will be cancelled. 
+The attack action damages the target unit in the very last cycle of the attack. So, if a unit starts attacking, and the target unit moves away before the attack is over, there will be no damage (since the target unit is not there any more). 
+
+If two units try to move into the same cell, at the same time (moves are effective in the very last time step of the move action), this is considered a "conflict" and needs to be resolved. When instantiating the UnitTypeTable class (that determines many aspects of the game rules), you can set different conflict resolution strategies:
+ * MOVE_CONFLICT_RESOLUTION_CANCEL_BOTH: both actions are canceled (replaced by *None*)
+ * MOVE_CONFLICT_RESOLUTION_CANCEL_RANDOM: one of the two actions is canceled at random (*Important note:*: this makes the game non-deterministic!)
+ * MOVE_CONFLICT_RESOLUTION_CANCEL_ALTERNATING: one of the two actions is canceled following a deterministic alternating policy (which keeps the game deterministic).
 
 A class called BranchingFactorCalculator in the ai package can be used to calculate the exact branching factor (number of player actions that a player can execute) in a given state. 
 

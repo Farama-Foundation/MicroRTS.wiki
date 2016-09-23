@@ -1,9 +1,10 @@
 # Class Organization
 
-After checking out the project, you'll have 3 folders: 
+After checking out the project, you'll have 4 folders: 
  * src: the Java source code
  * maps: some maps that you can use, feel free to crete your own maps
  * lib: the java libraries needed to run the game
+ * data: some AIs need some data (e.g., the AHTN AI needs an HTN definition of the domain), all of those data files are in this folder.
 
 The source code is organized in 5 packages:
  * *rts*: contains the classes that implement the game (units, actions, game state, loading and saving games to disk, etc.).

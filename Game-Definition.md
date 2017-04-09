@@ -20,16 +20,16 @@ In case a partially-observable game is run, unit types also have a "sightRadius"
 Units can perform the following actions:
  * *None*: the unit remains still for a certain number of cycles (specified as a parameter). 
  * *Move*: move one cell up, left, down or right. Parameters:
-  * Direction: up, left, down or right.
+   * Direction: up, left, down or right.
  * *Attack_Location*: attack a unit within range. The result is that the target unit loses hit points. Parameters:
-  * x,y coordinates of the attack location
+   * x,y coordinates of the attack location
  * *Harvest*: collect resources form a resource source. Parameters:
-  * Direction: up, left, down or right. (direction of where the resource source is)
+   * Direction: up, left, down or right. (direction of where the resource source is)
  * *Return*: deposit the resources the unit is carrying into a base. Parameters:
-  * Direction: up, left, down or right. (direction of where the base is)
+   * Direction: up, left, down or right. (direction of where the base is)
  * *Produce*: create a new unit. Parameters:
-  * Direction: up, left, down, right. (direction where the new unit will appear)
-  * Type: Base, Barracks, Worker, Light, Heavy. (the type of unit to produce)
+   * Direction: up, left, down, right. (direction where the new unit will appear)
+   * Type: Base, Barracks, Worker, Light, Heavy. (the type of unit to produce)
 
 Each different unit type can execute only a subset of these actions.
 

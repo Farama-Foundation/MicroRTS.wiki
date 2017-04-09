@@ -25,7 +25,7 @@ Let us describe each one of them in detail.
 
 An approach that has been shown to perform very well in practice for playing RTS games is to have a collection of predefined scripts or strategies, and then use search to decide which of them to apply in each situation. microRTS contains the following two versions of this approach:
 
- * *PortfolioAI*: This AI receives as input parameters a set of hoard-coded strategies. At run time, it tries them all, and determines which is the best one to use.
+ * *PortfolioAI*: This AI receives as input parameters a set of hard-coded strategies. At run time, it tries them all, and determines which is the best one to use.
 
 
 * *PGSAI* (Portfolio Greedy Search): This AI receives as input parameters a set of Scripts that can be used to control single units in the game. It performs greedy search to determine which is the script that each of the units should be using. This is an extended version of Churchill and Buro's algorithm (see "

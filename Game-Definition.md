@@ -1,6 +1,6 @@
 # Basics
 
-The game map is a rectangular grid, of arbitrary size. Recommended sizes are between 4x4 to 16x16. Larger maps than that might be too complex for the built-in AIs to handle.
+The game map is a rectangular grid, of arbitrary size. Recommended sizes are between 4x4 to 16x16. Larger maps than that might be too complex for the built-in AIs to handle, but in principle, you could define a map as large as needed (and some papers have used maps as large as 128x128).
 
 Each cell in the map can be an empty square or a wall. Walls cannot be destroyed in any way.
 
@@ -8,9 +8,9 @@ Many parts of the code are hardcoded to support only *2 player* games.
 
 Each player controls a set of units, and can create more by spending *resources*. There is only one kind of resource in microRTS, that can be considered as money.
 
-There are several basic types of units: resources, buildings and moving units. Units have the following attributes:
+There are several basic types of units: resources, buildings and moving units (the exact set of unit types available in a given game is specified in the *UnitTypeTable* class). Units have the following attributes:
  * position: the x,y coordinate
- * hit points: an integer number of hit points, when it reaches 0 , the unit disappears
+ * hit points: an integer number of hit points, when it reaches 0, the unit disappears
  * resources: some units can carry resources. When resources are carried back to a "base", the player owning that base can use those resources for creating new units.
 
 In case a partially-observable game is run, unit types also have a "sightRadius" variable that controls how far can each unit see. Players can only see what their units see.
@@ -33,9 +33,9 @@ Units can perform the following actions:
 
 Each different unit type can execute only a subset of these actions.
 
-Each unit can only execute one action at a time. When an action is issued to a unit, the action is carried out until the end, and cannot be canceled. All units *need* to be executing an action at all times. When an action finishes, the AI is responsible for issuing another action, otherwise a game cycle cannot be simulated. If the AI doesn't want a unit to execute an action in a particular game cycle, then it has to issue the special *none* action. The *none* action takes exactly as long as the *move* action.
+Each unit can only execute one action at a time. When an action is issued to a unit, the action is carried out until the end, and cannot be canceled. All units *need* to be executing an action at all times. When an action finishes, the AI is responsible for issuing another action, otherwise a game cycle cannot be simulated. If the AI doesn't want a unit to execute an action in a particular game cycle, then it has to issue the *None* action.
 
-The attack action damages the target unit in the very last cycle of the attack. So, if a unit starts attacking, and the target unit moves away before the attack is over, there will be no damage (since the target unit is not there any more). 
+The *Attack_Location* action damages the target unit in the very last cycle of the attack. So, if a unit starts attacking, and the target unit moves away before the attack is over, there will be no damage (since the target unit is not there any more). 
 
 If two units try to move into the same cell, at the same time (moves are effective in the very last time step of the move action), this is considered a "conflict" and needs to be resolved. When instantiating the UnitTypeTable class (that determines many aspects of the game rules), you can set different conflict resolution strategies:
  * MOVE_CONFLICT_RESOLUTION_CANCEL_BOTH: both actions are canceled (replaced by *None*)
@@ -47,7 +47,7 @@ A class called BranchingFactorCalculator in the ai package can be used to calcul
 
 # Unit Types
 
-Unit types can be defined through the *UnitType* class. However, I recommend using the predefined set of units (defined in the *UnitTypeTable* class as the VERSION_ORIGINAL version), since this allows for easy comparison of results among different publications. The default units are:
+Unit types can be defined through the *UnitType* class. However, I recommend using the predefined set of units (defined in the *UnitTypeTable* class as the VERSION_ORIGINAL or VERSION_ORIGINAL_FINETUNED versions), since this allows for easy comparison of results among different publications. The default units (in VERSION_ORIGINAL) are:
 
  * *Resource*: the source of resources, doesn't belong to any player, and cannot execute any actions. It only has one parameter: resources left. When the number of resources left reaches 0, the unit disappears.
  * *Base*: have 10 hit points, cost 10 resources to build, and take 250 time units to be built. They can only execute one action, produce. And they can only produce Workers. 

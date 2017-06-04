@@ -6,5 +6,5 @@ This page contains a list of papers/articles published that use microRTS (if you
 - Santiago Ontañón (2016) "Experiments on Learning Action Probability Models from Replay Data in RTS Games". In AIIDE 2016 Workshop on Artificial Intelligence in Adversarial Games.
 - Santiago Ontañón (2016) "Informed Monte Carlo Tree Search for Real-Time Strategy Games", in proceedings of IEEE-CIG 2016.
 - Marius Stanescu, Nicolas A Barriga, Andy Hess, Michael Buro (2016) "Evaluating Real-Time Strategy Game States Using Convolutional Neural Networks", in proceedings of IEEE-CIG 2016.
-- Santiago Ontañón (accepted 2017) Combinatorial Multi-Armed Bandits for Real-Time Strategy Games. In Journal of Artificial Intelligence Research (JAIR)
+- Santiago Ontañón (2017) Combinatorial Multi-Armed Bandits for Real-Time Strategy Games. In Journal of Artificial Intelligence Research (JAIR)
 - Alberto Uriarte and Santiago Ontañón (2017) Single Believe State Generation for Partially Observable Real-Time Strategy Games. In Proceedings of IEEE-CIG 2017

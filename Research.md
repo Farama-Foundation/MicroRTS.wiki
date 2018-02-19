@@ -10,3 +10,5 @@ This page contains a list of papers/articles published that use microRTS (if you
 - Santiago Ontañón (2017) Combinatorial Multi-Armed Bandits for Real-Time Strategy Games. In Journal of Artificial Intelligence Research (JAIR)
 - Alberto Uriarte and Santiago Ontañón (2017) Single Believe State Generation for Partially Observable Real-Time Strategy Games. In Proceedings of IEEE-CIG 2017
 - NA Barriga, M Stanescu, M Buro (2017) Game Tree Search Based on Non-Deterministic Action Scripts in Real-Time Strategy Games. In IEEE Transactions on Computational Intelligence and AI in Games 2017
+
+Additionally, if you want to check out the current state of the art bot results, check the microRTS competition website: https://sites.google.com/site/micrortsaicompetition/home

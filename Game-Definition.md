@@ -47,7 +47,7 @@ A class called BranchingFactorCalculator in the ai package can be used to calcul
 
 # Unit Types
 
-Unit types can be defined through the *UnitType* class. However, I recommend using the predefined set of units (defined in the *UnitTypeTable* class as the VERSION_ORIGINAL or VERSION_ORIGINAL_FINETUNED versions), since this allows for easy comparison of results among different publications. The default units (in VERSION_ORIGINAL) are:
+Unit types can be defined through the *UnitType* class. However, I recommend using the predefined set of units (defined in the *UnitTypeTable* class as the VERSION_ORIGINAL or VERSION_ORIGINAL_FINETUNED versions, and specially VERSION_ORIGINAL_FINETUNED, which is better balanced), since this allows for easy comparison of results among different publications. The default units (in VERSION_ORIGINAL) are:
 
  * *Resource*: the source of resources, doesn't belong to any player, and cannot execute any actions. It only has one parameter: resources left. When the number of resources left reaches 0, the unit disappears.
  * *Base*: have 10 hit points, cost 10 resources to build, and take 250 time units to be built. They can only execute one action, produce. And they can only produce Workers. 
@@ -57,4 +57,4 @@ Unit types can be defined through the *UnitType* class. However, I recommend usi
  * *Heavy*: have 4 hit points, cost 2 resources to build, and take 120 time units to be built. Heavy units can move (12 units of time per move) and attack (5 units of time per attack, and cause 4 damage).
  * *Ranged*: have 1 hit points, cost 2 resources to build, and take 100 time units to be built. Ranged units can move (12 units of time per move) and attack location (5 units of time per attack, and cause 1 damage) that is at distance 3 or less.
 
-An alternative definition for these units (for a more balanced gameplay can be used by using VERSION_ORIGINAL_FINETUNED in UnitTypeTable). 
+An alternative definition for these units (for a more balanced gameplay) can be used by using VERSION_ORIGINAL_FINETUNED in UnitTypeTable. 

@@ -21,6 +21,8 @@ Let us describe each one of them in detail.
 
  * *RangedRush*: The *RangedRush* AI also uses the abstraction layer implemented in the package "ai.abstraction", and implements a rush strategy that consists of: training one worker and make it gather resources. Once there are enough resources for building barracks, build a barracks. From that point on, train Ranged units constantly, and sent them to attack immediately to the nearest enemy unit.
 
+There are version of these strategies called "POWorkerRush", "POLightRush", etc. These are specifically designed for working in partially observable settings. They are not particularly good at it, but they are useful as baselines.
+
 ### Portfolio Search
 
 An approach that has been shown to perform very well in practice for playing RTS games is to have a collection of predefined scripts or strategies, and then use search to decide which of them to apply in each situation. microRTS contains the following two versions of this approach:

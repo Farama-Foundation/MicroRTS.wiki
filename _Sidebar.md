@@ -7,3 +7,5 @@
 * [Research](Research)
 
 ### [SynProS Framework](Synthesis-of-Programmatic-Strategies-Framework---SynProS)
+
+* [Publications](Publications)

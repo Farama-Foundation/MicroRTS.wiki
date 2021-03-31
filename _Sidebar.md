@@ -9,4 +9,4 @@
 ### [SynProS Framework](Synthesis-of-Programmatic-Strategies-Framework---SynProS)
 
 * [Publications and Project](Publications)
-* [Publications](Publications)
+* [Commands C - Basic Commands](Basic-Commands)

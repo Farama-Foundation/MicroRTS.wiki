@@ -1,1 +1,1 @@
-Basic Commands
+In our framework, a Domain Specific Functions (terminal C in the DSL) returns an action for a given state of the game. For example, if a grammar materialized in an Abstract Syntax Tree (AST) is used in a game played in a grid-world, then command c1, from the AST, could encode the knowledge to allow the agent to walk out of a complete path and collect resources.  That is,  for any state of the game, c1 returns an action that takes the agent closer to collect resources that are considered closest to him.

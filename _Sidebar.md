@@ -8,4 +8,5 @@
 
 ### [SynProS Framework](Synthesis-of-Programmatic-Strategies-Framework---SynProS)
 
+* [Publications and Project](Publications)
 * [Publications](Publications)

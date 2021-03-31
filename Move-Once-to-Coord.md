@@ -1,4 +1,4 @@
-Move Once to Coord works in the same method as [Move to Coord](https://github.com/Tathy/Interface_microRTS/wiki/Move-to-Coord), sending a specific type of units to a coordinate x and y. However, there are two new behaviors that differ this command from the other. Move Once to Coord sends a quantity of pre-defined units to the coordinates, and when one of these units reached the coordinates, the command is disabled. It means the command will not execute any action after being disabled. The textual structure is showed as:
+Move Once to Coord works in the same method as [Move to Coord](https://github.com/santiontanon/microrts/wiki/Move-to-Coord), sending a specific type of units to a coordinate x and y. However, there are two new behaviors that differ this command from the other. Move Once to Coord sends a quantity of pre-defined units to the coordinates, and when one of these units reached the coordinates, the command is disabled. It means the command will not execute any action after being disabled. The textual structure is showed as:
 
 ### moveOnceToCoord(`<Type>`,`<x-coordinate>`,`<y-coordinate>`,`<Quantity>`)
 

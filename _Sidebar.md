@@ -6,4 +6,4 @@
 * [Game Definition](Game-Definition)
 * [Research](Research)
 
-### [SynProS Framework](Home)
+### [SynProS Framework](Synthesis-of-Programmatic-Strategies-Framework---SynProS)

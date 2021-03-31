@@ -18,3 +18,4 @@
   * [Move to Unit](Move-to-Unit)
   * [Move to Coord](Move-to-Coord)
   * [Move Once to Coord](Move-Once-to-Coord)
+* [Domain-Specific Boolean Functions]()

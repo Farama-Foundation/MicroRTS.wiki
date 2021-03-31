@@ -1,1 +1,3 @@
-SynProS
+SynProS is one track in the [MicroRTS AI Competition](https://sites.google.com/site/micrortsaicompetition/home). This track has been created to motivate research questions in the synthesis of strategies (scripts) using techniques of program synthesis into the MicroRTS. We propose a domain-specific language for specifying programmatic-guided synthesis (SynProS) problem introduced below: 
+
+![DSL](images/dsl.png)

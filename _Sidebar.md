@@ -1,0 +1,7 @@
+### [MicroRTS](Home)
+
+* [Home](Home)
+* [Artificial Intelligence](Artificial-Intelligence)
+* [Code Guide](Code-Guide)
+* [Game Definition](Game-Definition)
+* [Research](Research)

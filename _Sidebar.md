@@ -11,3 +11,4 @@
 * [Publications and Project](Publications)
 * [Domain-Specific Functions](Domain-Specific-Functions---Basic-Commands)
   * [Build](Build)
+  * [Train](Train)

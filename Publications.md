@@ -5,4 +5,4 @@
 
 # Projects
 
-- A MicroRTS' Interface for writing scripts. https://github.com/Tathy/Interface_microRTS 
+- A MicroRTS' Interface for write scripts. https://github.com/Tathy/Interface_microRTS 

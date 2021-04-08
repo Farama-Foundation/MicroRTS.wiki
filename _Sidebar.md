@@ -15,7 +15,6 @@
 * [How to print one AST](print-ast)
 * [How to compose one AST manually](compose-ast-manually)
 * [Algorithm Example](algorithm-example)
-
 * [Publications and Projects](Publications)
 * [Domain-Specific Functions](Domain-Specific-Functions---Basic-Commands)
   * [Build](Build)

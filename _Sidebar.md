@@ -8,7 +8,7 @@
 
 ### [SynProS Framework](Synthesis-of-Programmatic-Strategies-Framework---SynProS)
 
-* [Publications and Project](Publications)
+* [Publications and Projects](Publications)
 * [Domain-Specific Functions](Domain-Specific-Functions---Basic-Commands)
   * [Build](Build)
   * [Train](Train)

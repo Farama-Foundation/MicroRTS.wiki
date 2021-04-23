@@ -30,7 +30,7 @@
   * [Ally Units](Ally-Units)
       * [HasNumberOfUnits](HasNumberOfUnits)
       * [HasNumberOfWorkersHarvesting](HasNumberOfWorkersHarvesting)
-      * [HasUnitThatKillsUnitInOneAttack](HasUnitThatKillsUnitInOneAttack)
+      * [HasUnitThatKillsInOneAttack](HasUnitThatKillsInOneAttack)
       * [HasUnitInEnemyRange](HasUnitInEnemyRange)
       * [HasUnitWithinDistanceFromEnemy](HasUnitWithinDistanceFromEnemy)
       * [HasNumberOfUnitsAttacking](HasNumberOfUnitsAttacking)

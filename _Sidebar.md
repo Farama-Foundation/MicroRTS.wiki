@@ -38,4 +38,4 @@
   * [Enemy Units](Enemy-Units)
       * [OpponentHasNumberOfUnits](OpponentHasNumberOfUnits)
       * [OpponentHasUnitThatKillsUnitInOneAttack](OpponentHasUnitThatKillsUnitInOneAttack)
-      * [Have Enemies in Units Range](Have-Enemies-in-Units-Range)
+      * [OpponentHasUnitInPlayerRange](OpponentHasUnitInPlayerRange)

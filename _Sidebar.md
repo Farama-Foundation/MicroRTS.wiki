@@ -28,7 +28,7 @@
 * [Domain-Specific Boolean Functions](Domain-Specific-Boolean-Functions)
   * [Negating Conditions](Negating-Conditions)
   * [Ally Units](Ally-Units)
-      * [HasNumberOfUnitsOfType](HasNumberOfUnitsOfType)
+      * [HasNumberOfUnits](HasNumberOfUnits)
       * [HasNumberOfWorkersHarvesting](HasNumberOfWorkersHarvesting)
       * [OpponentHasUnitThatKillsUnitOfTypeInOneAttack](OpponentHasUnitThatKillsUnitOfTypeInOneAttack)
       * [HasUnitInEnemyRange](HasUnitInEnemyRange)

@@ -2,8 +2,8 @@ Boolean functions regarding the player:
 
 * [HasNumberOfUnits](HasNumberOfUnits)
 * [HasNumberOfWorkersHarvesting](HasNumberOfWorkersHarvesting)
-* [OpponentHasUnitThatKillsUnitInOneAttack](OpponentHasUnitThatKillsUnitInOneAttack)
-* [HasUnitInEnemyRange](HasUnitInEnemyRange)
-* [HasUnitWithinDistanceFromEnemy](HasUnitWithinDistanceFromEnemy)
+* [HasUnitThatKillsInOneAttack](HasUnitThatKillsInOneAttack)
+* [HasUnitInOpponentRange](HasUnitInOpponentRange)
+* [HasUnitWithinDistanceFromOpponent](HasUnitWithinDistanceFromOpponent)
 * [HasNumberOfUnitsAttacking](HasNumberOfUnitsAttacking)
 * [IsPlayerBaseInPosition](IsPlayerBaseInPosition)

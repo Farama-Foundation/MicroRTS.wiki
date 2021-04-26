@@ -16,7 +16,6 @@ When build receives a `<unit>` as a parameter, the command will try to use the s
 
 ## Examples of how build can be viewed
 ### in code
-`CommandDSL build_example = new CommandDSL("build(Base,1,Down)");`
+`CommandDSL ast_example = new CommandDSL("build(Base,1,Down)");`
 ### by translate
-`build_example.translate()`
-`build(Base,1,Down)`
+`ast_example.translate()` --> print in Java console--> `build(Base,1,Down)`

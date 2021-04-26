@@ -36,6 +36,6 @@
       * [HasNumberOfUnitsAttacking](HasNumberOfUnitsAttacking)
       * [IsPlayerBaseInPosition](IsPlayerBaseInPosition)
   * [Enemy Units](Enemy-Units)
-      * [OpponentHasNumberOfUnits](Have-Quantity-of-Enemies-by-Type)
+      * [OpponentHasNumberOfUnits](OpponentHasNumberOfUnits)
       * [OpponentHasUnitThatKillsInOneAttack](OpponentHasUnitThatKillsInOneAttack)
       * [OpponentHasUnitInPlayerRange](OpponentHasUnitInPlayerRange)

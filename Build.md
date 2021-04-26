@@ -6,7 +6,7 @@ The option **Type** defines if you want to build a Base or a Barrack. The comman
 
 ## Combined with Loop ([For](https://github.com/santiontanon/microrts/wiki/Loop-Command))
 
-Build can be used inside of the *for* structure by adding a '<unit>' parameter into the parameter list. It changes the command a little, as the example below:
-### build(`<type>`,`<quantity>`,`<direction>`, '<unit>')
+Build can be used inside of the *for* structure by adding a `<unit>` parameter into the parameter list. It changes the command a little, as the example below:
+### build(`<type>`,`<quantity>`,`<direction>`, `<unit>`)
 
 

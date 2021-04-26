@@ -15,7 +15,7 @@ Build can be used inside of the *for* structure by adding a `<unit>` parameter i
 When build receives a `<unit>` as a parameter, the command will try to use the specified unit to construct a new structure of the type defined by `<type>`. If the build command is able to set up the action for the specific unit, it will return a command for the unit. If not, any action will be returned. 
 
 ## Examples of how build can be viewed
-### in code
+### In code (how to creat one)
 `CommandDSL ast_example = new CommandDSL("build(Base,1,Down)");`
-### by translate
+### By translate method
 `ast_example.translate()` --> print in Java console--> `build(Base,1,Down)`

@@ -1,6 +1,6 @@
 This command is responsible for build structures as Base and Barracks. 
 
-## Standalone application
+## Stand-alone application
 
 Used as a single command, **build** sends free units (units that have not received actions) to build a `<quantity>` of structures of type `<type>` in the cell located on the `<direction>` next to the unit. Build can be interpreted (composed) as:
 ### build(`<type>`,`<quantity>`,`<direction>`)

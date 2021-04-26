@@ -31,7 +31,7 @@
       * [HasNumberOfUnits](HasNumberOfUnits)
       * [HasNumberOfWorkersHarvesting](HasNumberOfWorkersHarvesting)
       * [HasUnitThatKillsInOneAttack](HasUnitThatKillsInOneAttack)
-      * [HasUnitInEnemyRange](HasUnitInEnemyRange)
+      * [HasUnitInOpponentRange](HasUnitInOpponentRange)
       * [HasUnitWithinDistanceFromEnemy](HasUnitWithinDistanceFromEnemy)
       * [HasNumberOfUnitsAttacking](HasNumberOfUnitsAttacking)
       * [IsPlayerBaseInPosition](IsPlayerBaseInPosition)

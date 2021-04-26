@@ -22,4 +22,4 @@ When **build** receives a `<unit>` as a parameter, the command will try to use t
 ### By friendly translate method
 `ast_example.friendly_translate()` --> print in Java console--> `build(Base,1,Down)`
 ### By formated Structured DSL Tree Pre-Order Print method
-BuilderDSLTreeSingleton.formatedStructuredDSLTreePreOrderPrint((iNodeDSLTree) ast_example); --> print in Java console--> `c->build(Base,1,Down)`
+`BuilderDSLTreeSingleton.formatedStructuredDSLTreePreOrderPrint((iNodeDSLTree) ast_example);` --> print in Java console--> `c->build(Base,1,Down)`

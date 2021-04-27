@@ -15,7 +15,6 @@
 * [How to print an AST](print-ast)
 * [How to manually compose an AST](manually-compose-ast)
 * [Synthesizer Example](synthesizer-example)
-* [Publications and Projects](Publications)
 * [Domain-Specific Functions](Domain-Specific-Functions---Basic-Commands)
   * [Build](Build)
   * [Train](Train)
@@ -41,3 +40,4 @@
       * [Opponent Has Unit In Player Range](Opponent-Has-Unit-In-Player-Range)
 * [Loop Command](Loop-Command)
   * [Examples - For](Examples-For)
+* [Publications and Projects](Publications)

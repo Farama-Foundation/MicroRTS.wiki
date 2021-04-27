@@ -18,4 +18,4 @@ Below, there are some pictures to illustrate how the attack works for each unit.
 ![Attack](https://github.com/rubensolv/Datasets/blob/6e3b7ba92db86c4afb21a4188d110e81276cd6be/images/attack_4.png)
 ![Attack](https://github.com/rubensolv/Datasets/blob/6e3b7ba92db86c4afb21a4188d110e81276cd6be/images/attack_5.png)
 
-If you have any questions to understand the units shown in the pictures above, please look at [Units Information](https://github.com/Tathy/Interface_microRTS/wiki/Necessary-Information-about-MicroRTS)
+If you have any questions to understand the units shown in the pictures above, please look at [Units Information](https://github.com/Tathy/Interface_microRTS/wiki/Necessary-Information-about-MicroRTS) or [Game Definition](https://github.com/santiontanon/microrts/wiki/Game-Definition).

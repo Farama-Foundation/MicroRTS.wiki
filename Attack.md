@@ -1,4 +1,8 @@
-Attack is a simple command that sends all units of a specific type to attack a target defined by a policy. The textual structure of the command is:
+This command sends units to attack a specified units' group of the opponent. 
+
+## Stand-alone application
+
+**Attack** is a simple command that sends all units of a specific type to attack a target defined by a policy. **Attack** can be interpreted (composed) as:
 
 ### attack(`<Type>`,`<Enemy Policy>`)
 
@@ -19,3 +23,21 @@ Below, there are some pictures to illustrate how the attack works for each unit.
 ![Attack](https://github.com/rubensolv/Datasets/blob/6e3b7ba92db86c4afb21a4188d110e81276cd6be/images/attack_5.png)
 
 If you have any questions to understand the units shown in the pictures above, please look at [Units Information](https://github.com/Tathy/Interface_microRTS/wiki/Necessary-Information-about-MicroRTS) or [Game Definition](https://github.com/santiontanon/microrts/wiki/Game-Definition).
+
+## Combined with Loop ([For](https://github.com/santiontanon/microrts/wiki/Loop-Command))
+
+**Attack** can be used inside of the *for* structure by adding a `<unit>` parameter into the parameter list. It changes the command like the example below:
+
+### attack(`<Type>`,`<Enemy Policy>`, `<unit>`)
+
+When **attack** receives a `<unit>` as a parameter, the command will try to use the specified unit to attack the opponent unit selected by the `<Enemy Policy>` that respects the type defined by the parameter `<type>`. If the **attack** command is able to set up the action for the specific unit, it will return a command for the unit. If not, any action will be returned. 
+
+## Examples of how **attack** can be presented
+### In code (how to creat one)
+`CommandDSL ast_example = new CommandDSL("attack(Worker,closest)");`
+### By translate method
+`ast_example.translate()` --> print in Java console--> `attack(Worker,closest)`
+### By friendly translate method
+`ast_example.friendly_translate()` --> print in Java console--> `attack(Worker,closest)`
+### By formated Structured DSL Tree Pre-Order Print method
+`BuilderDSLTreeSingleton.formatedStructuredDSLTreePreOrderPrint((iNodeDSLTree) ast_example);` --> print in Java console--> `c->attack(Worker,closest)`

@@ -15,7 +15,7 @@
 * [How to print an AST](print-ast)
 * [How to manually compose an AST](manually-compose-ast)
 * [Synthesizer Example](synthesizer-example)
-* [Domain-Specific Functions](Domain-Specific-Functions---Basic-Commands)
+* [Action Functions](Action-Functions)
   * [Build](Build)
   * [Train](Train)
   * [Harvest](Harvest)

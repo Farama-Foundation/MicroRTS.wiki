@@ -24,7 +24,7 @@
   * [Move to Unit](Move-to-Unit)
   * [Move to Coord](Move-to-Coord)
   * [Move Once to Coord](Move-Once-to-Coord)
-* [Domain-Specific Boolean Functions](Domain-Specific-Boolean-Functions)
+* [Boolean Functions](Boolean-Functions)
   * [Negating Conditions](Negating-Conditions)
   * [Ally Units](Ally-Units)
       * [Has Number Of Units](Has-Number-Of-Units)

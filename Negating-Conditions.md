@@ -17,7 +17,7 @@ line 4. `S2DSL S2If = new S2DSL(S5, new CDSL(cbuild));` <br>
 `S2If.translate()` --> print in Java console--> `if(!HaveUnitsinEnemyRange(Ranged)) then(build(Base,1,Right))`
 ### By friendly translate method
 `ast_example.friendly_translate()` --> print in Java console--> <br>
-line 1. `if not HaveUnitsinEnemyRange(Ranged)):` <br>
+line 1. `if not HaveUnitsinEnemyRange(Ranged):` <br>
 line 2. `....build(Base,1,Right)` <br>
 ### By formated Structured DSL Tree Pre-Order Print method
 `BuilderDSLTreeSingleton.formatedStructuredDSLTreePreOrderPrint((iNodeDSLTree) S2If);` --> print in Java console--> 

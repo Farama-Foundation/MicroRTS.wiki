@@ -14,7 +14,7 @@ The option **Type** defines if you want to build a Base or a Barrack. The comman
 ### build(`<type>`,`<quantity>`,`<direction>`,`<unit>`)
 When **build** receives a `<unit>` as a parameter, the command will try to use the specified unit to construct a new structure of the type defined by `<type>`. If the **build** command is able to set up the action for the specific unit, it will return a command for the unit. If not, any action will be returned. 
 
-## Examples of how **build** can be presented
+***
 ### In code (how to creat one)
 `CommandDSL ast_example = new CommandDSL("build(Base,1,Down)");`
 ### By translate method

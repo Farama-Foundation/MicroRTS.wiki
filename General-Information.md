@@ -13,4 +13,4 @@ line 5. `S1DSL root = new S1DSL(C);`<be>
 
 The script composed in the picture above has 3 commands: Harvest, Train, and Attack. In normal conditions, these commands are executed as the scheme:
 
-![Build Work](https://github.com/rubensolv/Datasets/blob/6e3b7ba92db86c4afb21a4188d110e81276cd6be/images/how_ex_2_simply.png)
+![Build Work](https://raw.githubusercontent.com/rubensolv/Datasets/master/images/how_ex_2_simply.png)

@@ -38,6 +38,8 @@
       * [Opponent Has Number Of Units](Opponent-Has-Number-Of-Units)
       * [Opponent Has Unit That Kills In One Attack](Opponent-Has-Unit-That-Kills-In-One-Attack)
       * [Opponent Has Unit In Player Range](Opponent-Has-Unit-In-Player-Range)
+* [Conditional Command](Conditional-Command)
+  * [Examples - If](Examples-If)
 * [Loop Command](Loop-Command)
   * [Examples - For](Examples-For)
 * [Publications and Projects](Publications)

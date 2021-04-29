@@ -1,4 +1,4 @@
-This boolean is responsible by evaluate if the opponent unit has been attacked by an opponent unit.
+This boolean is responsible by evaluate if there is a unit that has been attacked by an opponent unit.
 
 
 ## Stand-alone application

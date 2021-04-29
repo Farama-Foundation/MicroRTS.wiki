@@ -8,7 +8,7 @@ This command sends free units of type to move in the direction of a group of uni
 
 In short, you select one `<type>` to define which kind of units will be considered by the command and if these units will move in the direction of an ally or an opponent, using the parameter `<target_player>`. Defined these 2 parameters, you need to select the `<policy>`. This last parameter will guide the units, dynamically, following the instruction provided by the policy. 
 
-## Combined with Loop ([For](https://github.com/santiontanon/microrts/wiki/Loop-Command))
+## Used in a Loop ([For](https://github.com/santiontanon/microrts/wiki/Loop-Command))
 
 **MovetoUnit** can be used inside of the *for* structure by adding a `<unit>` parameter into the parameter list. It changes the command like the example below:
 
@@ -17,7 +17,9 @@ In short, you select one `<type>` to define which kind of units will be consider
 When the parameter `<unit>` is sending, the command will try to set up an action to the unit that is iterated by the loop. If any path, in the game, can be found between the `<unit>` and the calculated target, the command won't return any action to the specified unit. 
 
 
-## Examples of how **moveToUnit** can be presented
+
+***
+
 ### In code (how to creat one)
 `CommandDSL ast_example = new CommandDSL("moveToUnit(Base,Ally,mostHealthy)");`
 ### By translate method

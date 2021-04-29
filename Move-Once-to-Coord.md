@@ -10,7 +10,7 @@ In commands like that, when you need to define coordinates, keep in mind how the
 
 ![Coordinates](https://github.com/rubensolv/Datasets/blob/6e3b7ba92db86c4afb21a4188d110e81276cd6be/images/coordinates_1.png)
 
-## Combined with Loop ([For](https://github.com/santiontanon/microrts/wiki/Loop-Command))
+## Used in a Loop ([For](https://github.com/santiontanon/microrts/wiki/Loop-Command))
 
 **MoveOncetoCoord** can be used inside of the *for* structure by adding a `<unit>` parameter into the parameter list. It changes the command like the example below:
 
@@ -18,7 +18,9 @@ In commands like that, when you need to define coordinates, keep in mind how the
 
 When **moveOnceToCoord** receives a `<unit>` as a parameter, the command will use this specific unit to set up an action for it. 
 
-## Examples of how **moveOnceToCoord** can be presented
+
+***
+
 ### In code (how to creat one)
 `CommandDSL ast_example = new CommandDSL("moveOnceToCoord(Worker,1,2,2)");`
 ### By translate method

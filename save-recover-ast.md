@@ -10,7 +10,7 @@ line 1.  `BuilderDSLTreeSingleton builder = BuilderDSLTreeSingleton.getInstance(
 line 2.  `final JFileChooser fc = new JFileChooser();` <br>
 line 3.  `fc.setCurrentDirectory(new File(System.getProperty("user.home")));` <br>
 line 4.  `int result = fc.showOpenDialog(new JDialog());` <br>
-line 5.  if (result == JFileChooser.APPROVE_OPTION) {` <br>
+line 5.  `if (result == JFileChooser.APPROVE_OPTION) {` <br>
 line 6.  `...File selectedFile = fc.getSelectedFile();` <br>
 line 7.  `...System.out.println("Selected file: " + selectedFile.getAbsolutePath());` <br>
 line 8.  `...iDSL ast = SerializableController.recoverySerializable(selectedFile.getName(),` <br>

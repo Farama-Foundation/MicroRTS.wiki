@@ -1,15 +1,24 @@
-HasUnitThatKillsInOneAttack(t).
+This boolean is responsible for evaluating if the Ally player has one unit that can kill another unit's type (from the opponent) in one shot.
 
-This method returns true if the player controls a unit that is able to kill in a single attack a unit of type t controlled by the opponent.
 
-The translate method prints the following string:
+## Stand-alone application
+This method returns true if the player controls a unit that is able to kill in a single attack a unit of `<type>` controlled by the opponent. **HasUnitThatKillsInOneAttack** can be interpreted (composed) as:
 
-### HasUnitThatKillsInOneAttack(`<Type>`)
+### HasUnitThatKillsInOneAttack(`<type>`)
 
-HasUnitThatKillsInOneAttack(t, u).
+## Used in a Loop ([For](https://github.com/santiontanon/microrts/wiki/Loop-Command))
 
-This method returns true if the player controls a unit that is able to kill in a single attack the unit u of type t controlled by the opponent; the method returns false otherwise. Note that if the unit u isn't of type t, then the method also returns false. 
+This method returns true if the player controls a unit that is able to kill in a single attack the `<unit>` of `<type>` controlled by the opponent; the method returns false otherwise. Note that if the unit `<unit>` isn't of type `<type>`, then the method also returns false. 
+The parameter `<unit>` changes the command like the example below:
 
-The translate method prints the following string:
+### HasUnitThatKillsInOneAttack(`<type>`, `<unit>`)
 
-### HasUnitThatKillsInOneAttack(`<Type>`, `<Unit>`)
+***
+### In code (how to creat one)
+`BooleanDSL bool_example = new BooleanDSL("HasUnitThatKillsInOneAttack(Light)");`
+### By translate method
+`bool_example.translate()` --> print in Java console--> `HasUnitThatKillsInOneAttack(Light)`
+### By friendly translate method
+`bool_example.friendly_translate()` --> print in Java console--> `HasUnitThatKillsInOneAttack(Light)`
+### By formated Structured DSL Tree Pre-Order Print method
+`BuilderDSLTreeSingleton.formatedStructuredDSLTreePreOrderPrint((iNodeDSLTree) bool_example);` --> print in Java console--> `b->HasUnitThatKillsInOneAttack(Light)`

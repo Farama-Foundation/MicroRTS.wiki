@@ -18,3 +18,5 @@ The script composed in the picture above has 3 commands: Harvest, Train, and Att
 Let's imagine a situation where the map doesn't have any resources to be harvested. The execution of the script will be as follow:
 
 ![Flow 2](https://raw.githubusercontent.com/rubensolv/Datasets/master/images/how_ex_3_simpy.png)
+
+These two examples introduce how the scripts are executed by the framework.

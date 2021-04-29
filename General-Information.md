@@ -5,8 +5,8 @@ To explain the execution process, see this script:
 
 This example describes a simple Worker Rush strategy. This textual presentation shown above uses the print method called **translate** (see [Print AST](https://github.com/santiontanon/microrts/wiki/print-ast) for complementary information). Below, there is a code version to create the same structure using the AST scheme:
 
-line 1. `CommandDSL p1 = new CommandDSL("harvest(1)");        `
-line 2. `CommandDSL p2 = new CommandDSL("train(Worker,100,EnemyDir)");`
-line 3. `CommandDSL p3 = new CommandDSL("attack(Worker,closest)");        `
-line 4. `CDSL C = new CDSL(p1, new CDSL(p2, new CDSL(p3)));`
-line 5. `S1DSL root = new S1DSL(C);`
+line 1. `CommandDSL p1 = new CommandDSL("harvest(1)");        ` <br>
+line 2. `CommandDSL p2 = new CommandDSL("train(Worker,100,EnemyDir)");`<br>
+line 3. `CommandDSL p3 = new CommandDSL("attack(Worker,closest)");        `<br>
+line 4. `CDSL C = new CDSL(p1, new CDSL(p2, new CDSL(p3)));`<br>
+line 5. `S1DSL root = new S1DSL(C);`<br>

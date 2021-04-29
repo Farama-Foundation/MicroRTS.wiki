@@ -8,7 +8,7 @@ This command sends units, of a specific type, to move in direction of the farthe
 
 If the player has more than one base in-game, the command will send the units to move in direction of the base that has the farthest euclidian distance. To define this distance the command iterate over each players' unit, and measure the current distance between the unit and each base in-game, selecting the base that has the greatest distance between the unit and the base. If the player doesn't have any base in-game, the command won't return any command for any unit. If not exists a path between the unit and the selected base, the command won't return any command, either. 
 
-## Combined with Loop ([For](https://github.com/santiontanon/microrts/wiki/Loop-Command))
+## Used in a Loop ([For](https://github.com/santiontanon/microrts/wiki/Loop-Command))
 
 **MoveAway** can be used inside of the *for* structure by adding a `<unit>` parameter into the parameter list. It changes the command like the example below:
 
@@ -16,7 +16,9 @@ If the player has more than one base in-game, the command will send the units to
 
 When **moveaway** receives a `<unit>` as a parameter, the command will just try to set up an action for the unit that is iterated by the loop.
 
-## Examples of how **moveaway** can be presented
+
+***
+
 ### In code (how to creat one)
 `CommandDSL ast_example = new CommandDSL("moveaway(Light)");`
 ### By translate method

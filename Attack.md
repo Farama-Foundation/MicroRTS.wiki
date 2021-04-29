@@ -24,7 +24,7 @@ Below, there are some pictures to illustrate how the attack works for each unit.
 
 If you have any questions to understand the units shown in the pictures above, please look at [Units Information](https://github.com/Tathy/Interface_microRTS/wiki/Necessary-Information-about-MicroRTS) or [Game Definition](https://github.com/santiontanon/microrts/wiki/Game-Definition).
 
-## Combined with Loop ([For](https://github.com/santiontanon/microrts/wiki/Loop-Command))
+## Used in a Loop ([For](https://github.com/santiontanon/microrts/wiki/Loop-Command))
 
 **Attack** can be used inside of the *for* structure by adding a `<unit>` parameter into the parameter list. It changes the command like the example below:
 
@@ -32,7 +32,9 @@ If you have any questions to understand the units shown in the pictures above, p
 
 When **attack** receives a `<unit>` as a parameter, the command will try to use the specified unit to attack the opponent unit selected by the `<Opponent Policy>` that respects the type defined by the parameter `<type>`. If the **attack** command is able to set up the action for the specific unit, it will return a command for the unit. If not, any action will be returned. 
 
-## Examples of how **attack** can be presented
+
+***
+
 ### In code (how to creat one)
 `CommandDSL ast_example = new CommandDSL("attack(Worker,closest)");`
 ### By translate method

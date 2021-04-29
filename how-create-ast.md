@@ -15,3 +15,5 @@ If you want to change the solution, producing some modifications in the AST, the
 `iDSL sol3 = BuilderDSLTreeSingleton.getInstance().composeNeighbourPassively(sol1);`
 
 The difference between these two methods consists of how the probability distribution is used to pick up a node to be changed. In the method `composeNeighbour`, all nodes have the same probability. And `composeNeighbourPassively` has more changes to select leaves of the AST, which means that the leaves have more probability to be selected.
+
+BuilderDSLTreeSingleton has some parameters that can be changed to improve some characteristics in the generation process. Feel free to change them accordingly your necessities. 

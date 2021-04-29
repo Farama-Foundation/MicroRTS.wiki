@@ -10,7 +10,7 @@
 
 * [General Information](General-Information)
 * [Abstract Syntax Tree - AST](AST)
-* [How to create an AST](how-create-ast)
+* [How to create an AST](Creating-an-AST)
 * [How to save and recover an AST](Save-and-Recovery-one-AST)
 * [How to print an AST](print-ast)
 * [How to manually compose an AST](manually-compose-ast)

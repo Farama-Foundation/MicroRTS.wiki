@@ -12,11 +12,12 @@ The parameter **Direction** can be selected as the four basic directions (Right,
 
 ![Train](https://github.com/rubensolv/Datasets/blob/6e3b7ba92db86c4afb21a4188d110e81276cd6be/images/train_2.png)
 
-## Combined with Loop ([For](https://github.com/santiontanon/microrts/wiki/Loop-Command))
+## Used in a Loop ([For](https://github.com/santiontanon/microrts/wiki/Loop-Command))
 **Train** can appear inside of a loop, however, the command can't receive a unit as a parameter, which means that this command will be used always as the stand-alone way.
 
 
-## Examples of how **train** can be presented
+***
+
 ### In code (how to creat one)
 `CommandDSL ast_example = new CommandDSL("train(Worker,5,EnemyDir)");`
 ### By translate method

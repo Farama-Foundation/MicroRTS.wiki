@@ -8,14 +8,14 @@ This method returns true if the player controls `<number>` or more units of the 
 
 ## Used in a Loop ([For](https://github.com/santiontanon/microrts/wiki/Loop-Command))
 
-**HasNumberOfUnits** can appear inside of a loop/if structure, however, the command can't receive a unit as a parameter, which means that this boolean will be used always as the stand-alone way.
+**HasNumberOfUnits** can appear inside of a loop/if structure, however, the boolean can't receive a unit as a parameter, which means that this boolean will be used always as the stand-alone way.
 
 ***
 ### In code (how to creat one)
-`CommandDSL ast_example = new CommandDSL("build(Base,1,Down)");`
+`BooleanDSL bool_example = new BooleanDSL("HasNumberOfUnits(Light,1)");`
 ### By translate method
-`ast_example.translate()` --> print in Java console--> `build(Base,1,Down)`
+`bool_example.translate()` --> print in Java console--> `HasNumberOfUnits(Light,1)`
 ### By friendly translate method
-`ast_example.friendly_translate()` --> print in Java console--> `build(Base,1,Down)`
+`bool_example.friendly_translate()` --> print in Java console--> `HasNumberOfUnits(Light,1)`
 ### By formated Structured DSL Tree Pre-Order Print method
-`BuilderDSLTreeSingleton.formatedStructuredDSLTreePreOrderPrint((iNodeDSLTree) ast_example);` --> print in Java console--> `c->build(Base,1,Down)`
+`BuilderDSLTreeSingleton.formatedStructuredDSLTreePreOrderPrint((iNodeDSLTree) bool_example);` --> print in Java console--> `c->HasNumberOfUnits(Light,1)`

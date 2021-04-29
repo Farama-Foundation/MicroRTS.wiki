@@ -17,3 +17,5 @@ There are two types of booleans, one is focused on Allies units and another focu
     * [Opponent Has Number Of Units](Opponent-Has-Number-Of-Units)
     * [Opponent Has Unit That Kills In One Attack](Opponent-Has-Unit-That-Kills-In-One-Attack)
     * [Opponent Has Unit In Player Range](Opponent-Has-Unit-In-Player-Range)
+
+For more information and examples, please, see [Conditional If](https://github.com/santiontanon/microrts/wiki/Examples-If).

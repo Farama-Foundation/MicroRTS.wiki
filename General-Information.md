@@ -9,4 +9,8 @@ line 1. `CommandDSL p1 = new CommandDSL("harvest(1)");        ` <br>
 line 2. `CommandDSL p2 = new CommandDSL("train(Worker,100,EnemyDir)");`<br>
 line 3. `CommandDSL p3 = new CommandDSL("attack(Worker,closest)");        `<br>
 line 4. `CDSL C = new CDSL(p1, new CDSL(p2, new CDSL(p3)));`<br>
-line 5. `S1DSL root = new S1DSL(C);`<br>
+line 5. `S1DSL root = new S1DSL(C);`<be>
+
+The script composed in the picture above has 3 commands: Harvest, Train, and Attack. In normal conditions, these commands are executed as the scheme:
+
+![Build Work](https://github.com/rubensolv/Datasets/blob/6e3b7ba92db86c4afb21a4188d110e81276cd6be/images/how_ex_2_simply.png)

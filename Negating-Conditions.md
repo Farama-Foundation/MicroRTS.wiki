@@ -8,9 +8,12 @@ The symbol **!** negates the Boolean expression.
 
 ***
 ### In code (how to create one)
-line 1. `CommandDSL cbuild = new CommandDSL("build(Base,1,Right)");  `
+line 1. `CommandDSL cbuild = new CommandDSL("build(Base,1,Right)");  ` 
+
 line 2. `BooleanDSL bHaveUnits = new BooleanDSL("HaveUnitsinEnemyRange(Ranged)");`
+
 line 3. `S5DSL s5Negation = new S5DSL(S5DSLEnum.NOT, bHaveUnits);`
+
 line 4. `S2DSL S2If = new S2DSL(S5, new CDSL(cbuild));`
 
 ### By translate method
@@ -20,5 +23,7 @@ line 4. `S2DSL S2If = new S2DSL(S5, new CDSL(cbuild));`
 ### By formated Structured DSL Tree Pre-Order Print method
 `BuilderDSLTreeSingleton.formatedStructuredDSLTreePreOrderPrint((iNodeDSLTree) S2If);` --> print in Java console--> 
 line 1. `S2 - if(!HaveUnitsinEnemyRange(Ranged))`
+
 line 2. `│  └──C`
+
 line 3. `│  │  └──c->build(Base,1,Right)`

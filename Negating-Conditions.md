@@ -1,9 +1,24 @@
-Each boolean function follows this structure:
-### IF (``<boolean>``)
-
+Negating conditional is the formal name use to change any result provided by a [Boolean Functions](https://github.com/santiontanon/microrts/wiki/Boolean-Functions) into his opposite. Each Boolean function returns (after performing some evaluation in his processing) `true` or `false`. Negating a boolean function will change its result, for example, `true` to `false`, and vice-versa.
 The DSL supports the negation of Boolean expressions. 
 
-Using this command, you will change the command for this structure:
+Using negation, the Boolean function will appear in the `conditional method` as:
 ### IF (``!<boolean>``)
 
 The symbol **!** negates the Boolean expression. 
+
+***
+### In code (how to create one)
+`CommandDSL cbuild = new CommandDSL("build(Base,1,Right)");  `
+`BooleanDSL bHaveUnits = new BooleanDSL("HaveUnitsinEnemyRange(Ranged)");`
+`S5DSL s5Negation = new S5DSL(S5DSLEnum.NOT, bHaveUnits);`
+`S2DSL S2If = new S2DSL(S5, new CDSL(cbuild));`
+
+### By translate method
+`S2If.translate()` --> print in Java console--> `if(!HaveUnitsinEnemyRange(Ranged)) then(build(Base,1,Right))`
+### By friendly translate method
+`ast_example.friendly_translate()` --> print in Java console--> `if(!HaveUnitsinEnemyRange(Ranged)) then(build(Base,1,Right))`
+### By formated Structured DSL Tree Pre-Order Print method
+`BuilderDSLTreeSingleton.formatedStructuredDSLTreePreOrderPrint((iNodeDSLTree) ast_example);` --> print in Java console--> 
+`S2 - if(!HaveUnitsinEnemyRange(Ranged))`
+`│  └──C`
+`│  │  └──c->build(Base,1,Right)`

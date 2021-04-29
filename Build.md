@@ -8,7 +8,7 @@ The option **Type** defines if you want to build a Base or a Barrack. The comman
 
 ![Build Work](https://github.com/rubensolv/Datasets/blob/6e3b7ba92db86c4afb21a4188d110e81276cd6be/images/build_2.png)
 
-## Combined with Loop ([For](https://github.com/santiontanon/microrts/wiki/Loop-Command))
+## Used in a Loop ([For](https://github.com/santiontanon/microrts/wiki/Loop-Command))
 
 **Build** can be used inside of the *for* structure by adding a `<unit>` parameter into the parameter list. It changes the command like the example below:
 ### build(`<type>`,`<quantity>`,`<direction>`,`<unit>`)

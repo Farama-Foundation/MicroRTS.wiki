@@ -18,4 +18,4 @@ This method returns true if the player controls `<number>` or more units of the 
 ### By friendly translate method
 `bool_example.friendly_translate()` --> print in Java console--> `HasNumberOfUnits(Light,1)`
 ### By formated Structured DSL Tree Pre-Order Print method
-`BuilderDSLTreeSingleton.formatedStructuredDSLTreePreOrderPrint((iNodeDSLTree) bool_example);` --> print in Java console--> `c->HasNumberOfUnits(Light,1)`
+`BuilderDSLTreeSingleton.formatedStructuredDSLTreePreOrderPrint((iNodeDSLTree) bool_example);` --> print in Java console--> `b->HasNumberOfUnits(Light,1)`

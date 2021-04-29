@@ -1,4 +1,4 @@
-A Action Functions (terminal C in the DSL) returns an action for a given unit and state of the game. The framework contains the following DSF's functions:
+Action Functions (terminal C in the DSL) returns an action for a given unit and state of the game. The framework contains the following DSF's functions:
 
   * [Build](Build)
   * [Train](Train)

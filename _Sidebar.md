@@ -34,7 +34,7 @@
       * [Has Unit Within Distance From Opponent](Has-Unit-Within-Distance-From-Opponent)
       * [Has Number Of Units Attacking](Has-Number-Of-Units-Attacking)
       * [Is Player Base In Position](Is-Player-Base-In-Position)
-  * [Enemy Units](Enemy-Units)
+  * [Opponent Units](Opponent-Units)
       * [Opponent Has Number Of Units](Opponent-Has-Number-Of-Units)
       * [Opponent Has Unit That Kills In One Attack](Opponent-Has-Unit-That-Kills-In-One-Attack)
       * [Opponent Has Unit In Player Range](Opponent-Has-Unit-In-Player-Range)

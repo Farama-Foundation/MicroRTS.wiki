@@ -12,10 +12,12 @@ When one worker gets the resource from a collection point, it reduces the number
 
 ![](https://github.com/rubensolv/Datasets/blob/6e3b7ba92db86c4afb21a4188d110e81276cd6be/images/harv_2.png) ![](https://github.com/rubensolv/Datasets/blob/6e3b7ba92db86c4afb21a4188d110e81276cd6be/images/harv_3.png)
 
-## Combined with Loop ([For](https://github.com/santiontanon/microrts/wiki/Loop-Command))
+## Used in a Loop ([For](https://github.com/santiontanon/microrts/wiki/Loop-Command))
 **Harvest** can appear inside of a loop, however, the command can't receive a unit as a parameter, which means that this command will be used always as the stand-alone way.
 
-## Examples of how **harvest** can be presented
+
+***
+
 ### In code (how to creat one)
 `CommandDSL ast_example = new CommandDSL("harvest(2)");`
 ### By translate method

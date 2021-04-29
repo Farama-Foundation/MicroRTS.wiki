@@ -1,6 +1,5 @@
 This boolean is responsible for evaluating if the Ally player has one unit that can kill another unit's type (from the opponent) in one shot.
 
-
 ## Stand-alone application
 This method returns true if the player controls a unit that is able to kill in a single attack a unit of `<type>` controlled by the opponent. **HasUnitThatKillsInOneAttack** can be interpreted (composed) as:
 

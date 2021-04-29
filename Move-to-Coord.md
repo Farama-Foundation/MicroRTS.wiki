@@ -11,7 +11,7 @@ In commands like that, when you need to define coordinates, keep in mind how the
 
 ![Coordinates](https://github.com/rubensolv/Datasets/blob/6e3b7ba92db86c4afb21a4188d110e81276cd6be/images//coordinates_1.png)
 
-## Combined with Loop ([For](https://github.com/santiontanon/microrts/wiki/Loop-Command))
+## Used in a Loop ([For](https://github.com/santiontanon/microrts/wiki/Loop-Command))
 
 **MovetoCoord** can be used inside of the *for* structure by adding a `<unit>` parameter into the parameter list. It changes the command like the example below:
 
@@ -19,7 +19,9 @@ In commands like that, when you need to define coordinates, keep in mind how the
 
 When **moveToCoord** receives a `<unit>` as a parameter, the command will try to use the specified unit and the command will try to move this unit to the (`<x-coordinate>`,`<y-coordinate>`).
 
-## Examples of how **moveToCoord** can be presented
+
+***
+
 ### In code (how to creat one)
 `CommandDSL ast_example = new CommandDSL("moveToCoord(Worker,1,1)");`
 ### By translate method

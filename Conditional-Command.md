@@ -29,3 +29,12 @@ The complete structure can be interpreted (composed) as:
 
 Using the fragments above, we can compose a if-then-else structure by using the code:
 ### `new S2DSL(new S5DSL(boolC), cdslThen, cdslElse);`
+
+## Example 3. Using BuilderDSLTreeSingleton
+Class BuilderDSLTreeSingleton provides a method to get the structure `If` (S2DSL) in a simple way:
+* `BuilderDSLTreeSingleton.getInstance().buildS2Grammar(true);` -- Parameter true to compose if with <unit> parameter
+* `BuilderDSLTreeSingleton.getInstance().buildS2Grammar(false);`
+* `BuilderDSLTreeSingleton.getInstance().buildS2ThenGrammar(true);` -- Parameter true to compose if with <unit> parameter
+* `BuilderDSLTreeSingleton.getInstance().buildS2ThenGrammar(false);`
+* `BuilderDSLTreeSingleton.getInstance().buildS2ElseGrammar(true);` -- Parameter true to compose if with <unit> parameter
+* `BuilderDSLTreeSingleton.getInstance().buildS2ElseGrammar(false);`

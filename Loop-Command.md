@@ -38,3 +38,12 @@ line 1. `iCommandDSL c1 = new CommandDSL("build(Barrack,50,Down,u)");` <br>
 line 2. `CDSL C1 = new CDSL(c1);`<br>
 line 3. `S4DSL s4emp = new S4DSL(C1, new S4DSL(empty));`<br>
 line 4. `S3DSL instance = new S3DSL(s4emp);`<be>
+
+## Using BuilderDSLTreeSingleton
+Class BuilderDSLTreeSingleton provides a method to get the structure `For` (S4DSL) in a simple way:
+BuilderDSLTreeSingleton.getInstance().buildS4Grammar(`<include unit>`);
+BuilderDSLTreeSingleton.getInstance().buildS4RandomlyGrammar(`<include unit>`);
+BuilderDSLTreeSingleton.getInstance().buildS4WithCGrammar(`<include unit>`);
+BuilderDSLTreeSingleton.getInstance().buildS4WithS2Grammar(`<include unit>`);
+
+-- Parameter `<include unit>` indicates that the commands that are part of the **for**, needs or not, to receives the parameter `<unit>`.

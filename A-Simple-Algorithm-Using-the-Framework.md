@@ -1,4 +1,4 @@
-In this section, we will present how to use the framework to create a simple local search algorithm, based on the algorithm called "Self play with local search" wrote by Mariño _etal._ in his paper **Programmatic Strategies for Real-Time Strategy Games**. Below we have a copy of the algorithm:<br>
+In this section, we will present how to use the framework to create a simple local search algorithm, based on the algorithm called "Self play with local search" wrote by Mariño _etal._ in his paper **Programmatic Strategies for Real-Time Strategy Games** (see [Publications](https://github.com/santiontanon/microrts/wiki/Publications) for more information). Below we have a copy of the algorithm:<br>
 ![Self-play](https://raw.githubusercontent.com/rubensolv/Datasets/master/images/SA-local.png)<br>
 
 ### Example in code

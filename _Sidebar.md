@@ -13,7 +13,7 @@
 * [How to create an AST](Creating-an-AST)
 * [How to save and recover an AST](Save-and-Recovery-one-AST)
 * [How to manually compose an AST](Composing-a-AST-manually)
-* [Synthesizer Example](synthesizer-example)
+* [Synthesizer Example](A-Simple-Algorithm-Using-the-Framework)
 * [Action Functions](Action-Functions)
   * [Build](Build)
   * [Train](Train)

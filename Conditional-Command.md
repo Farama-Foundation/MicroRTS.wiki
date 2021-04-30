@@ -17,7 +17,7 @@ line 10. `CDSL cdslElse = new CDSL(c2, cdsl2);`<br>
 
 ## Example 1. If-Then
 The complete structure can be interpreted (composed) as:
-### IF (<boolean function>) Then(_list_(<action functions>))
+### IF (boolean function) Then(_list_(action functions))
 
 Using the fragments above, we can compose a if-then structure by using the code:
 ### `new S2DSL(new S5DSL(boolC), cdslThen);`
@@ -25,7 +25,7 @@ Using the fragments above, we can compose a if-then structure by using the code:
 
 ## Example 2. If-Then-Else
 The complete structure can be interpreted (composed) as:
-### IF (<boolean function>) Then(_list_(<action functions>)) Else(_list_(<action functions>))
+### IF (<boolean function>) Then(_list_(action functions)) Else(_list_(action functions))
 
 Using the fragments above, we can compose a if-then-else structure by using the code:
 ### `new S2DSL(new S5DSL(boolC), cdslThen, cdslElse);`

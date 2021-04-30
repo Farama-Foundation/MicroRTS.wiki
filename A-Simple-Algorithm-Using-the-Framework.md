@@ -14,7 +14,7 @@ line 8. `.......}            `<br>
 line 9. `}`<br>
 line 10. `return p;`<br>
 
-In this example `localSearch` is a simple method that produces a new AST and, if this new AST is better than the old, select the new one as a good solution. `Defeats` is a simple method that runs battles between the iDSL's returning if the second is better than the first. To reproduce the function `defeats` please visit one of these classes to have some guidance about how to run battles using iDSL, scripts, and agents pre-existents.
+In this example `localSearch` can be a simple method that produces a new AST and, if this new AST is better than the old, select the new one as a good solution. `Defeats` is a simple method that runs battles between the iDSL's returning if the second is better than the first. To reproduce the function `defeats` please visit one of these classes to have some guidance about how to run battles using iDSL, scripts, and agents pre-existents.
 * [SimpleTest](https://github.com/santiontanon/microrts/blob/master/src/ai/synthesis/runners/cleanAST/SimpleTest.java)
 * [Perform Clean Optimization](https://github.com/santiontanon/microrts/blob/master/src/ai/synthesis/runners/cleanAST/PerformCleanerASTOptim.java)
 * [Perform Optimization](https://github.com/santiontanon/microrts/blob/master/src/ai/synthesis/runners/cleanAST/PerformCleanerAST.java)

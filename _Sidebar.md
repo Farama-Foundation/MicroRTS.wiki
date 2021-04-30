@@ -12,7 +12,7 @@
 * [Abstract Syntax Tree - AST](AST)
 * [How to create an AST](Creating-an-AST)
 * [How to save and recover an AST](Save-and-Recovery-one-AST)
-* [How to manually compose an AST](manually-compose-ast)
+* [How to manually compose an AST](Composing-a-AST-manually)
 * [Synthesizer Example](synthesizer-example)
 * [Action Functions](Action-Functions)
   * [Build](Build)

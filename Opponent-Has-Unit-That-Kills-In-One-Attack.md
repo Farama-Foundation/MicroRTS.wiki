@@ -2,7 +2,7 @@ This boolean is responsible by evaluate if the opponent has a unit (in-game) abl
 
 ## Stand-alone application
 
-This method returns true if the opponent controls a unit that is able to kill in a single attack a unit of type `<type>` controlled by the player.**OpponentHasUnitThatKillsUnitInOneAttack** can be interpreted (composed) as:
+This method returns true if the opponent controls a unit that is able to kill in a single attack a unit of type `<type>` controlled by the player. **OpponentHasUnitThatKillsUnitInOneAttack** can be interpreted (composed) as:
 
 ### OpponentHasUnitThatKillsUnitInOneAttack(`<type>`)
 
